@@ -1,0 +1,48 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: grey;
+    justify-content: center;
+    height: 100vh;
+}
+#container{
+    border: 5px black solid;
+    width:200px;
+    
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: beige;
+    padding:30px;
+
+
+}
+#clock{
+font-size: 40px;
+font-family: monospace;
+font-weight: 900;
+}
+button{
+    width:100px;
+    height: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: medium;
+}
+#stop {
+background-color: black;
+color:white;
+border-radius: 14%;
+}
+#start{
+    background-color: green;
+    border-radius: 14%;
+}
+#reset{
+    background-color: red;
+    color:yellow;
+    border-radius: 14%;
+}
+button:hover{
+    cursor: pointer;
+}
